@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: tech-nexus-backend
+    env: node
+    buildCommand: npm install
+    startCommand: npm run server
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: SUPABASE_URL
+        value: https://bzicguxyenmvuqgoemzm.supabase.co
+      - key: SUPABASE_ANON_KEY
+        value: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImJ6aWNndXh5ZW5tdnF1Z29lbXptIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NTYxNDUwMDksImV4cCI6MjA3MTcyMTAwOX0.ioaTjtarUTAb93Sin-PXxvWzB6XdeLfC30MShvyCNog
